@@ -1,0 +1,77 @@
+/* SEUS ESTILOS ORIGINAIS (MANTIDOS INTACTOS) */
+body {
+    background-color: #184f59;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    position: relative;
+  }
+  
+  .logo {
+    position: absolute;
+    top: 05px;
+    right: 50px;
+    max-width: 150px;
+    width: auto;
+  }
+  
+  .container {
+    background: url('https://i.postimg.cc/52Qrw7xZ/BITCOIN.jpg') no-repeat center center/contain;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .content {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 8px;
+  }
+  
+  .content h2 {
+    margin-bottom: 20px;
+  }
+  
+  button {
+    background-color: #ea9f40;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #1ABC9C;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 10px;
+  }
+  
+  /* ESTILOS ADICIONAIS MÍNIMOS PARA O CONVERSOR */
+  .conversor-box {
+    margin-top: 20px;
+  }
+  
+  .conversor-input {
+    padding: 10px;
+    width: 200px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+  }
+  
+  .resultado {
+    margin-top: 15px;
+    font-size: 1.1em;
+    min-height: 20px;
+    color: #ea9f40;
+    font-weight: bold;
+  }
